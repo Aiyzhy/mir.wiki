@@ -6,4 +6,4 @@
 [laba35](https://aiyzhy.github.io/mir/after/index.html)
 
 ## Лаб39 Китайские Манты
-[laba34](https://aiyzhy.github.io/mir/lec32/index.html)
+[laba39](https://aiyzhy.github.io/mir/lec32/index.html)
